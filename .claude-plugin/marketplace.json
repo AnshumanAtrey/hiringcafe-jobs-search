@@ -1,0 +1,14 @@
+{
+  "name": "hiringcafe-jobs-search",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "hiringcafe-jobs-search",
+      "source": "./",
+      "description": "Scrape HiringCafe jobs by title, city or country, newest first: the employer's own apply link, published pay, seniority, skills, company size. No login."
+    }
+  ]
+}

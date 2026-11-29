@@ -1,0 +1,13 @@
+{
+  "name": "hiringcafe-jobs-search",
+  "displayName": "Hiring Cafe Jobs Scraper & API - Salary & Visa Sponsorship Jobs",
+  "description": "Scrape HiringCafe jobs by title, city or country, newest first: the employer's own apply link, published pay, seniority, skills, company size. No login.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/hiringcafe-jobs-search",
+  "repository": "https://github.com/AnshumanAtrey/hiringcafe-jobs-search",
+  "license": "MIT"
+}
